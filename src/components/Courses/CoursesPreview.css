@@ -1,0 +1,54 @@
+.cprev-section { padding: 90px 0; position: relative; overflow: hidden; }
+.cprev-bg { position: absolute; inset: 0; background: linear-gradient(135deg, #062a18 0%, #0B6E4F 55%, #1D9A6C 100%); }
+.cprev-inner { position: relative; z-index: 2; }
+
+.cprev-header { text-align: center; margin-bottom: 32px; }
+
+/* Tabs */
+.cprev-tabs { display: flex; justify-content: center; gap: 12px; margin-bottom: 36px; flex-wrap: wrap; }
+.cprev-tab { padding: 12px 28px; background: rgba(255,255,255,0.10); border: 1.5px solid rgba(255,255,255,0.20); color: rgba(255,255,255,0.80); border-radius: 50px; font-family: 'Poppins', sans-serif; font-weight: 600; font-size: 0.88rem; cursor: pointer; transition: all 0.28s; }
+.cprev-tab:hover { background: rgba(255,255,255,0.18); border-color: rgba(255,255,255,0.4); color: white; }
+.cprev-tab.active { background: white; color: #0B6E4F; border-color: white; box-shadow: 0 6px 18px rgba(0,0,0,0.15); }
+
+/* Panel */
+.cprev-panel { animation: cpFade 0.3s ease; }
+@keyframes cpFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
+/* Grid */
+.cprev-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+
+/* Card */
+.cprev-card { background: rgba(255,255,255,0.10); backdrop-filter: blur(14px); border: 1.5px solid rgba(255,255,255,0.18); border-radius: 18px; display: flex; flex-direction: column; overflow: hidden; transition: all 0.3s; }
+.cprev-card:hover { background: rgba(255,255,255,0.18); transform: translateY(-5px); border-color: rgba(255,255,255,0.35); box-shadow: 0 16px 40px rgba(0,0,0,0.2); }
+.cprev-card-featured { border-color: rgba(110,231,183,0.5); }
+
+.cprev-card-top { padding: 22px 20px 14px; border-bottom: 1px solid rgba(255,255,255,0.10); }
+.cprev-badge { display: inline-block; padding: 3px 12px; background: rgba(110,231,183,0.2); color: #6ee7b7; border-radius: 50px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.5px; margin-bottom: 8px; }
+.cprev-badge-gold { background: rgba(251,191,36,0.2); color: #fbbf24; }
+.cprev-card-top h3 { font-family: 'Montserrat', sans-serif; font-size: 0.98rem; font-weight: 800; color: white; margin-bottom: 4px; }
+.cprev-card-top p { font-size: 0.72rem; color: rgba(255,255,255,0.68); font-weight: 500; line-height: 1.4; }
+
+.cprev-list { list-style: none; padding: 16px 20px; flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.cprev-list li { font-size: 0.78rem; color: rgba(255,255,255,0.82); font-weight: 500; line-height: 1.5; }
+
+.cprev-btn { display: block; margin: 0 20px 20px; padding: 11px 18px; background: #4ade80; color: #064e3b; border-radius: 50px; font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 0.82rem; text-align: center; text-decoration: none; transition: all 0.28s; box-shadow: 0 4px 14px rgba(74,222,128,0.3); }
+.cprev-btn:hover { background: #86efac; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(74,222,128,0.4); }
+.cprev-btn-outline { background: transparent; color: #6ee7b7; border: 2px solid rgba(110,231,183,0.5); box-shadow: none; }
+.cprev-btn-outline:hover { background: rgba(110,231,183,0.12); border-color: #6ee7b7; }
+
+/* Info card */
+.cprev-info-card { background: rgba(255,255,255,0.08); backdrop-filter: blur(14px); border: 1.5px solid rgba(255,255,255,0.15); border-radius: 18px; padding: 24px 20px; display: flex; flex-direction: column; gap: 12px; transition: all 0.3s; }
+.cprev-info-card:hover { background: rgba(255,255,255,0.14); transform: translateY(-4px); }
+.cprev-info-icon { font-size: 2.2rem; }
+.cprev-info-card h4 { font-family: 'Montserrat', sans-serif; font-size: 0.92rem; font-weight: 800; color: white; line-height: 1.35; }
+.cprev-info-card p { font-size: 0.78rem; color: rgba(255,255,255,0.72); line-height: 1.65; }
+.cprev-mini-stats { display: flex; gap: 0; background: rgba(255,255,255,0.08); border-radius: 10px; overflow: hidden; }
+.cprev-mini-stats > div { flex: 1; padding: 10px 8px; text-align: center; border-right: 1px solid rgba(255,255,255,0.10); }
+.cprev-mini-stats > div:last-child { border-right: none; }
+.cprev-mini-stats strong { display: block; font-family: 'Montserrat', sans-serif; font-size: 0.92rem; font-weight: 900; color: #6ee7b7; line-height: 1; margin-bottom: 2px; }
+.cprev-mini-stats small { font-size: 0.65rem; color: rgba(255,255,255,0.60); font-weight: 500; }
+
+@media (max-width: 768px) {
+  .cprev-grid { grid-template-columns: 1fr; }
+  .cprev-tab { padding: 10px 20px; font-size: 0.82rem; }
+}
